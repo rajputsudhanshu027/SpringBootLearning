@@ -8,7 +8,7 @@ import org.springframework.stereotype.Service;
 public class orderService {
     private paymentService PaymentService;
 
-    public orderService(@Qualifier("paypal") paymentService PaymentService){
+    public orderService(@Qualifier("stripe") paymentService PaymentService){
         this.PaymentService = PaymentService;
     }
 
