@@ -4,11 +4,11 @@ import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.stereotype.Service;
 
 
-@Service
+//@Service
 public class orderService {
     private paymentService PaymentService;
 
-    public orderService(@Qualifier("stripe") paymentService PaymentService){
+    public orderService(paymentService PaymentService){
         this.PaymentService = PaymentService;
     }
 
