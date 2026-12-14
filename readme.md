@@ -18,7 +18,7 @@ My journey into Java backend development with Spring Boot.
 
 ## About
 
-A hands-on learning repository where I explore Spring Boot concepts, practice backend development, and build small applications while strengthening my Java skills.
+A hands-on learning repository where I explore Spring Boot concepts, practice backend development, and build small applications while strengthening my Java skills out of my own interest.
 
 ## 🎯 Objective
 
