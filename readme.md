@@ -2,7 +2,7 @@
 
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="100" alt="Spring Logo"/>
 
-# Spring Boot Learning
+# Spring Boot Learning and implementation
 
 **Learning • Building • Experimenting**
 
